@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description url="https://clemens29.github.io/beleg-update-site-s91155-s91160/">
+      Beleg MSE Update-Site
+   </description>
+   <feature url="features/s91155s91160.feature_1.0.0.jar" id="s91155s91160.feature" version="1.0.0"/>
+</site>
